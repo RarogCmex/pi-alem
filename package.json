@@ -1,0 +1,47 @@
+{
+  "name": "@rarogcmex/pi-alem",
+  "version": "0.1.0",
+  "description": "Alem (Alem Plus / Astana Hub) provider for pi — curated llm.alem.ai catalog (alemllm, kazllm, qwen3-6, gemma4, gpt-oss, deepseek-ocr), per-key model scoping, /login via /key/info, and a readable error layer.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RarogCmex/pi-alem.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RarogCmex/pi-alem/issues"
+  },
+  "homepage": "https://github.com/RarogCmex/pi-alem#readme",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "alem",
+    "alemllm",
+    "kazllm",
+    "astana-hub",
+    "openai-compat"
+  ],
+  "scripts": {
+    "test": "node --test --import ./test/no-network.ts 'test/*.test.ts'",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && npm test",
+    "live": "node live/check.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}

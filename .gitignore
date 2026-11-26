@@ -1,0 +1,8 @@
+# Keys — never committed, from the first commit on.
+secret.env
+*.env
+
+node_modules/
+
+# Machine-specific research artefacts (raw key-material echoes from probe runs).
+research/raw/
