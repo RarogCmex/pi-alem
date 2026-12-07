@@ -1,6 +1,6 @@
 {
   "name": "@rarogcmex/pi-alem",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Alem (Alem Plus / Astana Hub) provider for pi — curated llm.alem.ai catalog (alemllm, kazllm, qwen3-6, gemma4, gpt-oss, deepseek-ocr), per-key model scoping, /login via /key/info, and a readable error layer.",
   "type": "module",
   "license": "MIT",
