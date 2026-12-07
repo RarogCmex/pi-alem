@@ -16,6 +16,14 @@ npm run check              # typecheck + offline tests
 npm run live               # live harness — needs a real key, never part of npm test
 ```
 
+## Install
+
+```bash
+pi install git:github.com/RarogCmex/pi-alem@main
+# or from a checkout:  pi install ./
+/login alem                 # or: export ALEM_API_KEY=sk-…
+```
+
 ## Models
 
 Generated from `catalog.ts` (2026-11-26). `maxTokens` is pi's compaction reserve at the
